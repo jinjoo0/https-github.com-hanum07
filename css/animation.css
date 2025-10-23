@@ -1,0 +1,55 @@
+@charset "UTF-8";
+
+/********************************
+ animation
+ *******************************/
+
+@keyframes stretch {
+	0% {transform: scale(0.8);}
+	50% {transform: scale(1.4);}
+	100% {transform: scale(1.0);}
+}
+
+@keyframes shake {
+	0% {transform:translate(0, -3px)}
+	25% {transform:translate(0, 2px)}
+	50% {transform:translate(0, -3px)}
+	100% {transform:translate(0, 2px)}
+}
+
+@keyframes shake2 {
+	0% {transform:translate(-4px, 0)}
+	50% {transform:translate(2px, 0)}
+	100% {transform:translate(-2px, 0)}
+}/*사용 : 쿠폰 */
+
+
+
+/*박스라인 애니메이션*/
+.ani_linebox {position:relative; display:block; border:1px solid #ddd;}
+.ani_linebox .btn_icon {left:30px}
+.ani_linebox .line_top:before, .ani_linebox .line_top:after,
+.ani_linebox .line_btm:before, .ani_linebox .line_btm:after {content: ''; display:inline-block; position:absolute; width:100%; height:100%; background-color:#0d4ea6; transition:0.5s; z-index: 10;}
+.ani_linebox .line_top:before {left:0; top:0; width:0; height:2px;}
+.ani_linebox .line_top:after {left:0; top:0; width:2px; height:0;}
+.ani_linebox .line_btm:before {right:-1px; bottom:0; width:2px; height:0;}
+.ani_linebox .line_btm:after {right:0; bottom:-1px; width:0; height:2px;}
+
+.ani_linebox:hover,
+.ani_linebox:active,
+.ani_linebox:focus {box-shadow: 0 2px 5px rgba(0,0,0,0.2);}
+.ani_linebox:hover:after,
+.ani_linebox:active:after,
+.ani_linebox:focus:after {opacity:1;}
+.ani_linebox:hover .line_top:before,
+.ani_linebox:active .line_top:before,
+.ani_linebox:focus .line_top:before,
+.ani_linebox:hover .line_btm:after,
+.ani_linebox:active .line_btm:after,
+.ani_linebox:focus .line_btm:after {width:100%;}
+.ani_linebox:hover .line_top:after,
+.ani_linebox:active .line_top:after,
+.ani_linebox:focus .line_top:after,
+.ani_linebox:hover .line_btm:before,
+.ani_linebox:active .line_btm:before,
+.ani_linebox:focus .line_btm:before {height:100%;}

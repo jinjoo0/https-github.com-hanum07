@@ -1,0 +1,145 @@
+		<? include_once "../inc/header.php"; ?>  
+		<section class="sub_top">
+			<div class="sub_page_info inner">
+				<div class="left_area">
+					<h2 class="sub_title">회사소개</h2>
+					<div class="sub_nav">
+						<a href="./company01.php">CEO 메시지</a>
+						<a href="./company02.php">주요연혁</a>
+						<a class="active" href="#">오시는길</a>
+					</div>
+				</div>
+				<div class="breadcrumb"> 
+					<ul>
+						<li><a href="../main/index.php"><img src="../../images/sub/ico_home.png" alt="HOME"></a></li>
+						<li>회사소개</li>
+						<li>오시는길</li>
+					</ul>
+				</div>
+			</div>
+			<div class="sub_visual bg_0201 animate">&nbsp;</div>
+		</section>
+		<section id="map" class="sub_cont">
+			<div class="ceo_cont con_ani" data-aos="fade-up">
+				<div class="inner">  
+
+
+
+
+<style>
+.mapBox {margin-bottom:70px; }
+.mapBox:first-child {padding-top:0; background:none;}
+.mapBox:last-child {margin-bottom:0;}
+.mapBox::after {content:''; display:block; clear:both;}
+.mapBox > h3 {margin-bottom:30px; color:#191919; font-weight:700; font-size:42px; line-height:1.3; text-align:center;}
+.mapBox > h3 > span {color:var(--main-color);}
+.mapBox .mapInner {}
+.mapBox .mapInner .mapArea {position:relative; height:580px; background-color:#f9f9f9; transition:height 0.2s linear; z-index:2;}
+.mapBox .mapInner .mapArea .root_daum_roughmap {width:100%; height:100%;}
+.mapBox .mapInner .mapArea .wrap_map {height:100%;}
+.mapBox .mapInner .mapArea .wrap_map .map_border.border2 {display:block !important;}
+/* 구글지도
+.mapBox .mapInner .mapArea > iframe {width:100%; height:100%;}
+.mapBox .mapInner .mapArea > iframe .gmnoprint,
+.mapBox .mapInner .mapArea > iframe .gm-inset-map {display:none !important;}*/
+.mapBox .mapInner .mapInfobox {position:relative; margin-top:-80px; padding:0 8%; z-index:5;}
+.mapBox .mapInner .mapInfobox .mapinfoInner {position:relative; display:flex; justify-content:center; flex-direction:column; margin:0 auto; padding:40px 300px 40px 40px; min-height:160px; max-width:1080px; background-color:#fff; box-shadow:8px 10px 40px 0 rgba(0,0,0,0.14); border-radius:10px;}
+.mapBox .mapInner .mapInfobox .mapinfoInner .mapInfo {}
+.mapBox .mapInner .mapInfobox .mapinfoInner .mapInfo > li {position:relative; padding-left:75px; font-size:18px; line-height:1.8;}
+.mapBox .mapInner .mapInfobox .mapinfoInner .mapInfo > li .tit {position:absolute; left:0; top:0; color:#191919; font-weight:700;}
+.mapBox .mapInner .mapInfobox .mapinfoInner .mapInfo > li .tit > span {display:block; position:relative; padding-left:15px;}
+.mapBox .mapInner .mapInfobox .mapinfoInner .mapInfo > li .tit > span::before {content:''; position:absolute; left:0; top:13px; width:5px; height:5px; background-color:var(--main-color); border-radius:50%;}
+.mapBox .mapInner .mapInfobox .mapinfoInner .mapLink {position:absolute; right:130px; top:50%; width:200px; transform:translateY(-50%);}
+.mapBox .mapInner .mapInfobox .mapinfoInner .mapLink > a {position:relative; display:flex; align-items:center; padding:0 20px 0 45px; width:100%; min-height:60px; font-size:16px; color:#fff; background-color:var(--main-color); text-decoration:none; border-radius:5px;}
+.mapBox .mapInner .mapInfobox .mapinfoInner .mapLink > a::before {content:''; display:block; position:absolute; left:14px; top:50%; width:22px; height:22px; background:url("../../images/sub/google.svg") center 0 no-repeat; transform:translateY(-50%); background-size:contain;}
+.mapBox .mapInner .mapInfobox .mapinfoInner .mapLink > a > span {position:relative; display:block; padding-right:50px; width:100%;}
+.mapBox .mapInner .mapInfobox .mapinfoInner .mapLink > a > span::after {content:''; display:block; position:absolute; right:20px; top:50%; width:22px; height:10px; background:url("../../images/sub/img_more_arrow.svg") right bottom no-repeat; transform:translateY(-50%);}
+
+.mapBox .mapInner .mapInfobox .mapinfoInner .mapLink > a:hover > span::after,
+.mapBox .mapInner .mapInfobox .mapinfoInner .mapLink > a:focus > span::after {right:0; width:42px; transition:right 0.2s linear, width 0.2s linear;}
+
+	/*media query*/
+@media screen and (max-width:1200px) {
+	.mapBox {margin-left:20px; margin-right:20px;}
+	.mapBox > h3 {font-size:38px;}
+	.mapBox .mapInner .mapArea {height:500px;}
+	
+	.mapBox .mapInner .mapInfobox {padding:0 4%;}
+
+
+}
+@media screen and (max-width:1200px) {
+}
+@media screen and (max-width:1024px) {
+	.mapBox {margin-bottom:50px; padding-top:40px;}
+	.mapBox .mapInner .mapArea {height:460px;}
+	.mapBox .mapInner .mapInfobox {margin-top:-40px;}
+	.mapBox .mapInner .mapInfobox .mapinfoInner {padding:30px;}
+	.mapBox .mapInner .mapInfobox .mapinfoInner .mapInfo {margin-bottom:20px;}
+	.mapBox .mapInner .mapInfobox .mapinfoInner .mapLink {position:static; right:auto; top:auto; width:100%; transform:translateY(0);}
+	.mapBox .mapInner .mapInfobox .mapinfoInner .mapLink > a {min-height:50px; width: auto;}
+	.mapBox .mapInner .mapInfobox .mapinfoInner .mapInfo > li{font-size:1.6rem;}
+
+}
+@media screen and (max-width:767px) {
+	.mapBox {margin-left:0; margin-right:0;}
+	.mapBox > h3 {margin-bottom:20px; font-size:30px;}
+	.mapBox .mapInner .mapArea {height:420px;}
+	.mapBox .mapInner .mapInfobox {padding:0 10px;}
+	.mapBox .mapInner .mapInfobox .mapinfoInner {padding:20px;}
+	.mapBox .mapInner .mapInfobox .mapinfoInner .mapInfo > li .tit > span::before {top:9px;}
+	.mapBox .mapInner .mapInfobox .mapinfoInner .mapInfo > li{font-size:1.5rem;}
+}
+@media screen and (max-width:640px) {
+	.mapBox > h3 {font-size:26px;}
+	
+	.mapBox .mapInner .mapInfobox .mapinfoInner .mapInfo > li {padding-left:60px;}
+}
+@media screen and (max-width:480px) {
+}
+@media screen and (max-width:360px) {
+}
+</style>
+
+				<div class="mapBox">
+					<div class="mapInner">
+						<div class="mapArea"> 
+							<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3225.7705189698813!2d128.34796931197278!3d36.05030607235567!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3565c029aaf986a9%3A0xd17eb782134e0f4f!2z6rK97IOB67aB64-EIOy5oOqzoeq1sCDslb3rqqnrqbQg6rWQOOq4uCA1OQ!5e0!3m2!1sko!2skr!4v1752305282880!5m2!1sko!2skr" width="100%" height="580" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+						</div>
+						<div class="mapInfobox">
+							<div class="mapinfoInner">
+								<ul class="mapInfo">
+									<li><strong class="tit"><span>주소</span></strong>서울시 영등포구 당산로2길 12,701호 (문래동, 에이스테크노타워)</li>
+									<li><strong class="tit"><span>TEL</span></strong>02-2633-0763</li>
+									<li><strong class="tit"><span>FAX</span></strong>02-2671-7751</li>
+								</ul>
+								<div class="mapLink"><a href="http://naver.me/FzIh5dUV" target="_blank" title="새창"><span>구글 지도 보기</span></a></div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+
+
+
+
+
+
+
+
+
+				</div>
+			</div>
+		</section>
+ 
+ 
+
+		<!-- footer -->
+		<? include_once "../inc/footer.php"; ?>
+		<!-- //footer -->
+	</div>
+</body>
+</html>
+
+
+

@@ -1,0 +1,117 @@
+@charset "UTF-8";
+
+@font-face {
+   font-family: 'NSK';
+   font-style: normal;
+   font-weight: 300;
+   src: local('Noto Sans Regular'), local('NotoSans-Regular'),
+        url(../css/fonts/NotoSansKR-Light.woff2) format('woff2'),
+        url(../css/fonts/NotoSansKR-Light.woff) format('woff'),
+        url(../css/fonts/NotoSansKR-Light.otf) format('opentype');
+}
+@font-face {
+   font-family: 'NSK';
+   font-style: normal;
+   font-weight: 400;
+   src: local('Noto Sans Regular'), local('NotoSans-Regular'),
+        url(../css/fonts/NotoSansKR-Regular.woff2) format('woff2'),
+        url(../css/fonts/NotoSansKR-Regular.woff) format('woff'),
+        url(../css/fonts/NotoSansKR-Regular.otf) format('opentype');
+}
+@font-face {
+   font-family: 'NSK';
+   font-style: normal;
+   font-weight: 500;
+   src: local('Noto Sans Medium'), local('NotoSans-Medium'),
+        url(../css/fonts/NotoSansKR-Medium.woff2) format('woff2'),
+        url(../css/fonts/NotoSansKR-Medium.woff) format('woff'),
+        url(../css/fonts/NotoSansKR-Medium.otf) format('opentype');
+}
+@font-face {
+   font-family: 'NSK';
+   font-style: normal;
+   font-weight: 700;
+   src: local('Noto Sans Bold'), local('NotoSans-Bold'),
+        url(../css/fonts/NotoSansKR-Bold.woff2) format('woff2'),
+        url(../css/fonts/NotoSansKR-Bold.woff) format('woff'),
+        url(../css/fonts/NotoSansKR-Bold.otf) format('opentype');
+}
+
+
+@font-face {
+   font-family: 'Pretendard';
+   font-style: normal;
+   font-weight: 300;
+   src: local('Pretendard-Light'), local('Pretendard-Light'),
+        url(../css/fonts/Pretendard-Light.woff2) format('woff2'),
+        url(../css/fonts/Pretendard-Light.woff) format('woff'),
+        url(../css/fonts/Pretendard-Light.otf) format('opentype');
+}
+@font-face {
+   font-family: 'Pretendard';
+   font-style: normal;
+   font-weight: 400;
+   src: local('Pretendard-Regular'), local('Pretendard-Regular'),
+        url(../css/fonts/Pretendard-Regular.woff2) format('woff2'),
+        url(../css/fonts/Pretendard-Regular.woff) format('woff'),
+        url(../css/fonts/Pretendard-Regular.otf) format('opentype');
+}
+@font-face {
+   font-family: 'Pretendard';
+   font-style: normal;
+   font-weight: 500;
+   src: local('Pretendard-Medium'), local('Pretendard-Medium'),
+        url(../css/fonts/Pretendard-Medium.woff2) format('woff2'),
+        url(../css/fonts/Pretendard-Medium.woff) format('woff'),
+        url(../css/fonts/Pretendard-Medium.otf) format('opentype');
+}
+@font-face {
+   font-family: 'Pretendard';
+   font-style: normal;
+   font-weight: 600;
+   src: local('Pretendard-SemiBold'), local('Pretendard-SemiBold'),
+        url(../css/fonts/Pretendard-SemiBold.woff2) format('woff2'),
+        url(../css/fonts/Pretendard-SemiBold.woff) format('woff'),
+        url(../css/fonts/Pretendard-SemiBold.otf) format('opentype');
+}
+@font-face {
+   font-family: 'Pretendard';
+   font-style: normal;
+   font-weight: 700;
+   src: local('Pretendard-Bold'), local('Pretendard-Bold'),
+        url(../css/fonts/Pretendard-Bold.woff2) format('woff2'),
+        url(../css/fonts/Pretendard-Bold.woff) format('woff'),
+        url(../css/fonts/Pretendard-Bold.otf) format('opentype');
+}
+
+
+
+/* EXO2.0 */
+@font-face {
+   font-family: 'EXO';
+   font-style: normal;
+   font-weight: 300;
+   src: local('Pretendard-Thin'), local('Pretendard-Thin'),
+        url(../css/fonts/Pretendard-Thin.woff) format('woff');
+}
+@font-face {
+   font-family: 'EXO';
+   font-style: normal;
+   font-weight: 400;
+   src: local('Pretendard-Regular'), local('Pretendard-Regular'),
+        url(../css/fonts/Pretendard-Regular.woff) format('woff');
+}
+@font-face {
+   font-family: 'EXO';
+   font-style: normal;
+   font-weight: 500;
+   src: local('Pretendard-Medium'), local('Pretendard-Medium'),
+        url(../css/fonts/Pretendard-Medium.woff) format('woff');
+}
+@font-face {
+   font-family: 'EXO';
+   font-style: normal;
+   font-weight: 700;
+   src: local('Pretendard-Bold'), local('Pretendard-Bold'),
+        url(../css/fonts/Pretendard-Bold.woff) format('woff');
+}
